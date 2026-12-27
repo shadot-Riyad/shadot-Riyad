@@ -1,28 +1,34 @@
-# 👋 Hi, I'm Shadot Hossan Riyad
+<p align="center"><img src="banner.svg" alt="Shadot Hossan Riyad" width="100%"></p>
 
-### 🧪 Support & QA Engineer · Working towards SQA Automation
+<p align="center">
+I test software to find problems before users do, and I am building my skills in test automation.<br>
 📍 Dhaka, Bangladesh
+</p>
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square) ![Newman](https://img.shields.io/badge/Newman-FF6C37?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square)
+## 🎯 What I Do
 
-## 🛠️ Skills
-| Area | Tools and Topics |
-|---|---|
-| 📝 Manual Testing | Test Plan, Test Cases, Bug Reporting |
-| 🤖 Automation | Playwright, Selenium (JavaScript) |
-| 🔌 API Testing | Postman, Newman |
-| 🔧 Tools | Git, GitHub, JIRA |
+📝 **Manual Testing**  ·  Test plans, test cases, bug reports<br>
+🤖 **Automation**  ·  Playwright and Selenium with JavaScript<br>
+🔌 **API Testing**  ·  Postman and Newman<br>
+🔧 **Workflow**  ·  Git, GitHub, JIRA
 
-## 🚀 Featured Projects
-| Project | What it does |
-|---|---|
-| [Demo Web Shop Automation](https://github.com/shadot-Riyad/demowebshop-playwright-api) | UI and API test automation |
-| [SauceDemo Playwright](https://github.com/shadot-Riyad/saucedemo-playwright-pom) | Data-driven login tests |
-| [Crop Recommendation](https://github.com/shadot-Riyad/crop-recommendation) | Machine learning thesis project |
+## 🚀 Selected Work
 
-## 📫 Contact Me
-| Platform | Link |
-|---|---|
-| 💼 LinkedIn | [linkedin.com/in/shadot-riyad7](https://www.linkedin.com/in/shadot-riyad7) |
-| 👥 Facebook | [facebook.com/Shadot.Riyad](https://www.facebook.com/Shadot.Riyad) |
-| 🌐 Portfolio | [Visit my portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) |
+**[Demo Web Shop Automation](https://github.com/shadot-Riyad/demowebshop-playwright-api)**<br>
+UI and API test automation for an e-commerce demo site.
+
+**[SauceDemo Login Automation](https://github.com/shadot-Riyad/saucedemo-playwright-pom)**<br>
+Data-driven login tests with Page Object Model.
+
+**[Crop Recommendation System](https://github.com/shadot-Riyad/crop-recommendation)**<br>
+Machine learning thesis project.
+
+---
+
+<h3 align="center">🤝 Let’s Connect</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="28"></a>&nbsp;
+  <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="28"></a>&nbsp;
+  <a href="https://shadot-riyad.github.io/Riyad_v5.2/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" height="28"></a>
+</p>

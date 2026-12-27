@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Shadot Hossan Riyad">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#60A5FA"/></linearGradient></defs>
+<rect width="900" height="220" rx="18" fill="#0F172A"/>
+<circle cx="820" cy="40" r="110" fill="#2DD4BF" opacity=".10"/><circle cx="760" cy="200" r="70" fill="#60A5FA" opacity=".10"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="56" y="92" font-size="42" font-weight="700" fill="#F8FAFC">Shadot Hossan Riyad</text>
+<rect x="58" y="112" width="90" height="4" rx="2" fill="url(#a)"/>
+<text x="56" y="150" font-size="20" fill="#2DD4BF">Support &amp; QA Engineer</text>
+<text x="56" y="182" font-size="15" fill="#94A3B8">Manual Testing  •  Automation  •  API Testing</text>
+</g></svg>
