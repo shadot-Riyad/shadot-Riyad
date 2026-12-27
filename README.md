@@ -30,5 +30,5 @@ Machine learning thesis project.
 <p align="center">
   <a href="https://www.linkedin.com/in/shadot-riyad7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="28"></a>&nbsp;
   <a href="https://www.facebook.com/Shadot.Riyad"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="28"></a>&nbsp;
-  <a href="[https://shadot-riyad.github.io/Riyad_v5.2/](https://shadot-riyad.github.io/)"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" height="28"></a>
+  <a href="https://shadot-riyad.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" height="28"></a>
 </p>
