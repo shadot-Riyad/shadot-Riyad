@@ -20,5 +20,9 @@
 | [SauceDemo Playwright](https://github.com/shadot-Riyad/saucedemo-playwright-pom) | Data-driven login tests |
 | [Crop Recommendation](https://github.com/shadot-Riyad/crop-recommendation) | Machine learning thesis project |
 
-## 📫 Find Me
-🌐 [Portfolio](https://shadot-riyad.github.io/Riyad_v5.2/)
+## 📫 Contact Me
+| Platform | Link |
+|---|---|
+| 💼 LinkedIn | [linkedin.com/in/shadot-riyad7](https://www.linkedin.com/in/shadot-riyad7) |
+| 👥 Facebook | [facebook.com/Shadot.Riyad](https://www.facebook.com/Shadot.Riyad) |
+| 🌐 Portfolio | [Visit my portfolio](https://shadot-riyad.github.io/Riyad_v5.2/) |
